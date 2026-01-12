@@ -1,0 +1,52 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+
+}
+
+ul,
+ol {
+  padding: 0;
+}
+
+button {
+  user-select: none;
+}
+
+button.selected {
+  background-color: rgb(42, 102, 82);
+}
+
+.loading {
+  animation: loading 0.7s ease-in-out infinite alternate;
+}
+
+@keyframes loading {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0.3;
+  }
+}
+
+.selection {
+  .title {
+    margin: 5em 0em;
+  }
+  .title button {
+    width: 100%;
+  }
+
+  .difficulty {
+    margin-bottom: 3em;
+  }
+
+  .difficulty .options {
+    display: flex;
+    justify-content: space-between;
+  }
+}

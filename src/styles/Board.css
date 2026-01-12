@@ -1,0 +1,76 @@
+.board {
+  --base-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* body {
+  border: 1px solid red;
+}
+
+#root {
+  border: 5px solid green;
+} */
+
+.game-screen {
+  display: grid;
+  grid-template-areas:
+    "back score"
+    "board board";
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1em;
+
+  > .back {
+    justify-self: start;
+    grid-area: back;
+  }
+
+  > .score {
+    justify-self: end;
+    grid-area: score;
+  }
+
+  > .board {
+    grid-area: board;
+  }
+}
+
+.board,
+.card {
+  box-shadow: var(--base-shadow);
+  border-radius: 1em;
+  background-color: #6666;
+}
+
+.board {
+  padding: 1em;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: center;
+  gap: 1em;
+}
+
+.card {
+  font-size: clamp(0.35rem, 1.477vw + 0.055rem, 1rem);
+  min-width: 0;
+  padding: 1em 1em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (width>=1280px) {
+  .board.large {
+    grid-template-columns: repeat(8, 1fr);
+  }
+}
+
+.result-screen {
+  h2 {
+    margin-bottom: 1em;
+  }
+  .options {
+    display: flex;
+    justify-content: space-between;
+  }
+}
