@@ -12,8 +12,8 @@ const difficulties = {
 };
 
 function App() {
-  const [screenStage, setScreenStage] = useState(1);
-  const [chosenDifficulty, setChosenDifficulty] = useState("expert");
+  const [screenStage, setScreenStage] = useState(0);
+  const [chosenDifficulty, setChosenDifficulty] = useState("easy");
   const [result, setResult] = useState({});
   const poolSize = difficulties[chosenDifficulty];
   const initialDeck = useMemo(
